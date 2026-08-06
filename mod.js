@@ -15,5 +15,5 @@ category:"liquids",
 density: 2500,
 temp: 1250,
 tempLow: 200,
-stateLow: "stone",
+stateLow: "stone"
 };
